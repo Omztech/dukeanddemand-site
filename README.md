@@ -26,5 +26,7 @@ Cloudflare Pages updates the live site within a minute.
 ## Contact
 
 Dominic Thompson
+
 WhatsApp: +234 902 508 3343
+
 Email: dukeanddemandstudios@gmail.com
