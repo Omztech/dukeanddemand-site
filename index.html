@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duke &amp; Demand Studios | Ads, websites and follow up systems that turn leads into paying customers</title>
+<meta name="description" content="I'm Dominic. I run Facebook, Instagram and YouTube ads, build websites, funnels and AI follow up systems that turn your leads, patients and buyers into paying customers. Free check from me.">
+<meta name="theme-color" content="#2A242A">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<meta property="og:title" content="Duke &amp; Demand Studios">
+<meta property="og:description" content="Ads, websites, funnels and follow up systems that turn your leads into paying customers.">
+<meta property="og:image" content="images/logo-gold-square.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#F7B115; --bronze:#C2944D; --cream:#FBF4E6; --charcoal:#2A242A;
+  --offwhite:#F5F2EB; --ink:#0E0B0E; --ink2:#161216; --card:#1D181D; --line:rgba(194,148,77,.22);
+  --white:#fff; --wrap:1200px; --wa:#25D366;
+  --grad:linear-gradient(100deg,#F7B115 0%,#FFD978 35%,#C2944D 70%,#F7B115 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--offwhite);background:var(--ink);line-height:1.65;font-size:16px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif;margin:0;line-height:1.12;letter-spacing:-.01em}
+p{margin:0 0 16px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+section{padding:112px 0;position:relative}
+.label{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-transform:uppercase;letter-spacing:1.8px;font-size:12.5px;color:var(--gold);margin-bottom:14px}
+.label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h2{font-size:clamp(30px,4.4vw,52px);font-weight:700;margin-bottom:18px}
+.intro{font-size:clamp(16px,1.6vw,19px);max-width:760px;opacity:.82;margin-bottom:48px}
+.center{text-align:center}.center .intro{margin-left:auto;margin-right:auto}
+.grad-text{background:var(--grad);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.outline{color:transparent;-webkit-text-stroke:1.5px var(--offwhite)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:15.5px;padding:15px 26px;border-radius:999px;text-decoration:none;transition:.25s;border:1.5px solid transparent;cursor:pointer;font-family:Poppins,sans-serif;line-height:1}
+.btn-gold{background:var(--gold);color:var(--charcoal);box-shadow:0 10px 30px rgba(247,177,21,.25)}
+.btn-gold:hover{background:var(--offwhite);transform:translateY(-2px)}
+.btn-line{border-color:rgba(247,177,21,.7);color:var(--offwhite)}
+.btn-line:hover{background:var(--gold);color:var(--charcoal)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.btn-dark{background:var(--charcoal);color:var(--offwhite)}
+.btn-dark:hover{background:var(--ink);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+
+/* scroll progress + top glow */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:200;background:linear-gradient(90deg,#F7B115,#C2944D,#FBF4E6,#F7B115);background-size:300% 100%;box-shadow:0 0 12px rgba(247,177,21,.7)}
+.spin-glow{position:fixed;top:-55vmax;left:50%;width:110vmax;height:110vmax;margin-left:-55vmax;border-radius:50%;background:conic-gradient(from 0deg,rgba(247,177,21,.13),rgba(194,148,77,.04),rgba(251,244,230,.08),rgba(247,177,21,.02),rgba(247,177,21,.13));filter:blur(40px);pointer-events:none;z-index:0;will-change:transform}
+
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(14,11,14,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo img{height:46px;width:auto}
+.menu{display:flex;gap:26px}
+.menu a{text-decoration:none;font-weight:500;font-size:14.5px;opacity:.88;position:relative}
+.menu a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:.25s}
+.menu a:hover{opacity:1;color:var(--gold)}.menu a:hover::after{width:100%}
+.nav-cta{display:flex;gap:10px}
+.nav-cta .btn{padding:11px 18px;font-size:14px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--offwhite);width:46px;height:46px;cursor:pointer;font-size:22px}
+
+/* hero */
+.hero{padding:88px 0 96px;overflow:hidden;background:radial-gradient(900px 500px at 85% 30%,rgba(247,177,21,.16),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(194,148,77,.14),transparent 60%),var(--ink)}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(194,148,77,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(194,148,77,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(247,177,21,.45);border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold);background:rgba(247,177,21,.06);margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hi{color:var(--bronze);font-weight:500;font-size:16.5px;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5.4vw,70px);font-weight:700;line-height:1.02;margin-bottom:28px}
+.hero h1 span{display:block}
+.hero p.big{font-size:clamp(16px,1.6vw,18.5px);opacity:.82;max-width:620px}
+.small-line{font-size:14px;opacity:.65;margin-top:18px;max-width:560px}
+
+/* moving dot around key words */
+.orbit{position:relative;display:inline-block;padding:0 .18em;border-radius:12px}
+.orbit::before{content:"";position:absolute;inset:-6px -8px;border:1px dashed rgba(247,177,21,.45);border-radius:14px;pointer-events:none}
+.orbit::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#FFE08A;box-shadow:0 0 10px 3px rgba(247,177,21,.9),0 0 24px 6px rgba(247,177,21,.45);animation:orbit 5s linear infinite;pointer-events:none}
+@keyframes orbit{0%{top:-11px;left:-13px}25%{top:-11px;left:calc(100% + 3px)}50%{top:calc(100% + 1px);left:calc(100% + 3px)}75%{top:calc(100% + 1px);left:-13px}100%{top:-11px;left:-13px}}
+
+.photo-wrap{position:relative;justify-self:center;width:min(430px,100%)}
+.arch{position:relative;border-radius:240px 240px 28px 28px;padding:3px;background:conic-gradient(from var(--a,0deg),#F7B115,#C2944D,#FBF4E6,#F7B115);animation:rot 8s linear infinite;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(247,177,21,.18)}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes rot{to{--a:360deg}}
+.arch img{border-radius:236px 236px 25px 25px;width:100%;aspect-ratio:715/911;object-fit:cover;background:#111}
+.float{position:absolute;background:rgba(22,18,22,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:13px;line-height:1.35;box-shadow:0 16px 40px rgba(0,0,0,.45);animation:bob 5s ease-in-out infinite}
+.float b{display:block;font-family:"Space Grotesk";font-size:22px;color:var(--gold)}
+.f1{left:-46px;top:16%}.f2{right:-38px;top:46%;animation-delay:-1.6s}.f3{left:-20px;bottom:8%;animation-delay:-3.2s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.stars{color:var(--gold);letter-spacing:2px}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2);overflow:hidden;padding:18px 0;position:relative}
+.track{display:flex;gap:0;width:max-content;animation:mq 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font-family:"Space Grotesk";font-weight:600;font-size:clamp(16px,2vw,22px);white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:26px}
+.track span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.track span:nth-child(odd){color:transparent;-webkit-text-stroke:1px var(--offwhite)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.track.rev{animation-direction:reverse;animation-duration:46s}
+
+/* proof */
+.proof{padding:56px 0;background:linear-gradient(180deg,var(--ink2),var(--ink))}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{border:1px solid var(--line);border-radius:18px;padding:26px 22px;background:linear-gradient(160deg,rgba(247,177,21,.07),rgba(255,255,255,.01));text-align:center}
+.stat b{display:block;font-family:"Space Grotesk";font-size:clamp(30px,3.6vw,46px);line-height:1.05;margin-bottom:8px}
+.stat span{font-size:14px;opacity:.82}
+
+/* cards */
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{position:relative;background:linear-gradient(160deg,#211B21,#171317);border:1px solid var(--line);border-radius:18px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(247,177,21,.55);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 0 1px rgba(247,177,21,.15)}
+.card h3{font-size:20px;font-weight:600;margin-bottom:10px}
+.card p{opacity:.8;margin:0}
+.card .tag{font-size:11.5px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--bronze);margin-bottom:10px}
+.card .build{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;opacity:.9}
+.card .build b{color:var(--gold);font-weight:600}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(247,177,21,.1);border:1px solid rgba(247,177,21,.35);margin-bottom:18px;color:var(--gold)}
+.ico svg{width:24px;height:24px}
+
+/* light sections */
+.light{background:var(--cream);color:var(--charcoal)}
+.light .card{background:#fff;border-color:rgba(194,148,77,.25);color:var(--charcoal)}
+.light .card:hover{box-shadow:0 20px 50px rgba(42,36,42,.12)}
+.light .label{color:var(--bronze)}.light .label::before{background:var(--bronze);box-shadow:none}
+.light .outline{-webkit-text-stroke-color:var(--charcoal)}
+.light .ico{background:rgba(194,148,77,.1);border-color:rgba(194,148,77,.4);color:var(--bronze)}
+.light .btn-line{color:var(--charcoal);border-color:var(--charcoal)}
+.light .btn-line:hover{background:var(--charcoal);color:var(--gold)}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips a,.chips span{font-size:13px;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(247,177,21,.05);text-decoration:none;transition:.2s}
+.chips a:hover{background:var(--gold);color:var(--charcoal);border-color:var(--gold)}
+.light .chips a,.light .chips span{background:var(--cream);border-color:rgba(194,148,77,.4)}
+.chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.chip-row a{font-size:14px;font-weight:500;padding:10px 16px;border-radius:999px;border:1px solid rgba(194,148,77,.45);text-decoration:none;transition:.2s;display:inline-flex;align-items:center;gap:8px}
+.chip-row a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.chip-row a:hover{background:var(--gold);color:var(--charcoal);border-color:var(--gold)}
+
+.closing{max-width:780px;margin:52px auto 32px;text-align:center;font-size:17.5px}
+.closing strong{font-weight:600}
+
+/* tabs deep section */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:36px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--offwhite);font-family:Poppins;font-weight:600;font-size:14.5px;padding:12px 20px;border-radius:999px;cursor:pointer;transition:.2s}
+.tab.on,.tab:hover{background:var(--gold);color:var(--charcoal);border-color:var(--gold)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.panel.on{display:grid;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.flow{list-style:none;margin:0;padding:0;counter-reset:s}
+.flow li{counter-increment:s;position:relative;padding:0 0 22px 58px}
+.flow li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700;font-size:15px;background:rgba(247,177,21,.12);border:1px solid rgba(247,177,21,.45);color:var(--gold)}
+.flow li::after{content:"";position:absolute;left:20px;top:46px;bottom:4px;width:1px;background:var(--line)}
+.flow li:last-child::after{display:none}
+.flow b{display:block;font-family:"Space Grotesk";font-size:18px;margin-bottom:4px}
+.flow p{margin:0;opacity:.8;font-size:15.5px}
+.result-box{border-radius:18px;padding:30px;background:linear-gradient(160deg,rgba(247,177,21,.14),rgba(194,148,77,.04));border:1px solid rgba(247,177,21,.4)}
+.result-box h3{font-size:22px;margin-bottom:14px}
+.result-box ul{margin:0 0 20px;padding-left:20px}
+.result-box li{margin-bottom:8px;opacity:.9}
+
+/* journey steps */
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;position:relative;margin-bottom:56px}
+.steps::before{content:"";position:absolute;top:25px;left:7%;right:7%;height:2px;background:linear-gradient(90deg,transparent,var(--bronze),var(--gold),var(--bronze),transparent)}
+.step{position:relative;text-align:center}
+.step .dot{width:50px;height:50px;border-radius:50%;background:var(--gold);color:var(--charcoal);display:grid;place-items:center;margin:0 auto 16px;font-family:"Space Grotesk";font-weight:700;font-size:19px;box-shadow:0 0 0 6px rgba(247,177,21,.15)}
+.step h3{font-size:17px;font-weight:600;margin-bottom:6px}
+.step p{font-size:14.5px;opacity:.8;margin:0}
+.note-box{border-left:3px solid var(--gold);background:rgba(247,177,21,.07);padding:22px 28px;max-width:780px;margin:0 auto 32px;border-radius:0 12px 12px 0;font-size:17px}
+.light .note-box{background:#fff;border-left-color:var(--bronze)}
+
+/* service cards clickable */
+a.card{text-decoration:none;display:block;color:inherit}
+.go{margin-top:18px;font-weight:600;font-size:14px;color:var(--gold);display:inline-flex;align-items:center;gap:8px}
+.light .go{color:var(--bronze)}
+.go::after{content:"\2192";transition:.2s}
+a.card:hover .go::after{transform:translateX(5px)}
+
+/* carousels */
+.carousel{position:relative}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 22px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:none}
+.c-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.c-nav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(247,177,21,.5);background:transparent;color:var(--gold);font-size:20px;cursor:pointer;transition:.2s}
+.c-nav button:hover{background:var(--gold);color:var(--charcoal)}
+.light .c-nav button{color:var(--charcoal);border-color:var(--charcoal)}
+.light .c-nav button:hover{background:var(--charcoal);color:var(--gold)}
+.shot{color:var(--offwhite);width:min(520px,82vw);border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.3s}
+.shot:hover{border-color:rgba(247,177,21,.6)}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .6s}
+.shot:hover img{transform:scale(1.04)}
+.shot .cap{padding:18px 20px}
+.shot .cap b{font-family:"Space Grotesk";font-size:17px;display:block;margin-bottom:4px}
+.shot .cap span{font-size:14px;opacity:.75}
+.shot .cap a{color:var(--gold);font-weight:600;font-size:14px;text-decoration:none;display:inline-block;margin-top:8px}
+
+/* featured work */
+.work .card{padding:0;overflow:hidden}
+.work .card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.work .card .in{padding:26px}
+.work .result{font-weight:500;margin-top:12px;opacity:1;color:var(--offwhite)}
+.light .work .result{color:var(--charcoal)}
+.ph{aspect-ratio:16/10;display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700;font-size:24px;text-align:center;padding:20px;color:var(--gold);background:radial-gradient(circle at 30% 20%,rgba(247,177,21,.35),transparent 55%),linear-gradient(135deg,#2A242A,#4a3d33)}
+
+/* site links */
+.sites{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sites a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-size:14px;font-weight:500;background:rgba(255,255,255,.02);transition:.2s;word-break:break-all}
+.sites a::after{content:"\2197";color:var(--gold);flex:none}
+.sites a:hover{border-color:var(--gold);background:rgba(247,177,21,.08);transform:translateY(-2px)}
+.sites a small{display:block;font-size:11.5px;opacity:.6;font-weight:400}
+
+/* reviews */
+.review{width:min(400px,84vw);background:#fff;color:var(--charcoal);border-radius:18px;padding:28px;border:1px solid rgba(194,148,77,.3);display:flex;flex-direction:column}
+.review .q{font-size:56px;line-height:.6;color:var(--gold);font-family:"Space Grotesk";height:26px}
+.review p{font-style:italic;opacity:.88;flex:1}
+.review .who{border-top:1px solid #eee;padding-top:14px;margin-top:8px;font-size:14px}
+.review .who b{display:block;font-family:"Space Grotesk";font-size:15.5px}
+.review .who span{color:var(--bronze)}
+.video-box{margin-top:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.video-frame{position:relative;border-radius:20px;overflow:hidden;padding:3px;background:var(--grad)}
+.video-frame iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}
+
+/* prices */
+.price-card{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.price-card .in{padding:28px;flex:1}
+.price-card .p{background:var(--charcoal);color:var(--gold);font-family:"Space Grotesk";font-weight:700;font-size:24px;padding:16px 28px}
+.price-card.start{outline:2px solid var(--gold);outline-offset:-2px}
+.start-tag{display:inline-block;background:var(--gold);color:var(--charcoal);font-size:11px;font-weight:600;text-transform:uppercase;padding:4px 9px;border-radius:6px;margin-bottom:10px}
+.naira{margin-top:26px;font-size:15.5px;text-align:center}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.proc .card .n{font-family:"Space Grotesk";font-weight:700;font-size:48px;line-height:1;margin-bottom:14px}
+
+/* faq */
+.faq-list{max-width:860px;margin:0 auto}
+details{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:rgba(255,255,255,.02);transition:.2s}
+details[open]{border-color:rgba(247,177,21,.6);background:rgba(247,177,21,.05)}
+summary{list-style:none;cursor:pointer;padding:20px 24px;font-family:"Space Grotesk";font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--gold);transition:.2s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details .a{padding:0 24px 22px;opacity:.85}
+details .a p:last-child{margin:0}
+
+/* agencies */
+.agency{background:linear-gradient(180deg,#000,#0E0B0E);border-top:4px solid var(--gold)}
+.agency-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.agency p{opacity:.85}
+.agency em{font-style:italic;color:var(--cream)}
+.mock{background:#fff;color:var(--charcoal);border-radius:18px;padding:26px;border:1px solid rgba(194,148,77,.3);box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(1.5deg)}
+.mock .lg{border:2px dashed var(--bronze);padding:10px;text-align:center;font-weight:600;font-size:13px;letter-spacing:1px;margin-bottom:18px;border-radius:8px}
+.mock .row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #eee;font-size:14px}
+.mock .row b{font-family:"Space Grotesk"}
+
+/* form */
+.form-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:start}
+.form-card{background:#fff;color:var(--charcoal);border-radius:20px;padding:38px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+label{display:block;font-weight:500;font-size:14px;margin:0 0 6px}
+input,select,textarea{width:100%;font-family:Poppins;font-size:16px;padding:14px;border:1px solid rgba(194,148,77,.45);border-radius:10px;margin-bottom:16px;background:#fff;color:var(--charcoal)}
+input:focus,select:focus,textarea:focus{outline:none;border:2px solid var(--gold);padding:13px}
+textarea{height:120px;resize:vertical}
+.form-card .btn{width:100%}
+.form-note{font-size:14px;opacity:.7;margin-top:12px;text-align:center}
+.contact-list{list-style:none;padding:0;margin:26px 0 0}
+.contact-list li{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.contact-list .ico{margin:0;width:44px;height:44px}
+.contact-list a{text-decoration:none;font-weight:500;overflow-wrap:anywhere}
+.form-grid>*,.hero-grid>*,.agency-grid>*,.video-box>*,.panel>*,.grid>*{min-width:0}
+footer a{overflow-wrap:anywhere}
+.contact-list a:hover{color:var(--gold)}
+
+/* final cta */
+.final{background:var(--grad);background-size:200% auto;animation:shine 10s linear infinite;color:var(--charcoal)}
+.final h2{font-size:clamp(32px,5vw,58px)}
+
+/* footer */
+footer{background:#000;color:rgba(245,242,235,.75);padding:80px 0 0;font-size:15px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1.4fr 1fr;gap:40px}
+.foot .logo img{height:58px;margin-bottom:16px}
+footer h3{color:var(--gold);font-size:17px;margin-bottom:16px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--gold)}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:10px}
+.bottom{border-top:1px solid rgba(194,148,77,.35);margin-top:52px;padding:24px 0;font-size:13px;opacity:.8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* floating whatsapp + to top */
+.wa{position:fixed;right:24px;bottom:24px;z-index:90;display:flex;align-items:center;gap:12px;text-decoration:none}
+.wa .bubble{background:#fff;color:var(--charcoal);font-weight:500;font-size:14px;padding:8px 14px;border-radius:20px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa .circle{width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);animation:ring 2.6s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+#toTop{position:fixed;right:30px;bottom:100px;z-index:90;width:50px;height:50px;border-radius:50%;border:0;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(10px);background:conic-gradient(var(--gold) 0deg,var(--bronze) calc(var(--p,0)*0.5deg),var(--cream) calc(var(--p,0)*1deg),rgba(255,255,255,.12) calc(var(--p,0)*1deg));padding:3px}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ink);color:var(--gold);font-size:20px;font-weight:700}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+
+/* ===== section backgrounds (added) ===== */
+section.light{overflow:hidden;background:radial-gradient(760px 420px at 92% 0%,rgba(247,177,21,.16),transparent 62%),radial-gradient(620px 420px at 0% 100%,rgba(194,148,77,.16),transparent 62%),linear-gradient(180deg,#FBF4E6,#F7EEDC)}
+section.light::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(194,148,77,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(194,148,77,.14) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 75%)}
+section.light::after{content:"";position:absolute;width:460px;height:460px;border-radius:50%;right:-140px;top:18%;pointer-events:none;background:radial-gradient(circle,rgba(247,177,21,.22),transparent 65%);animation:drift 16s ease-in-out infinite}
+#how::after,#work::after{right:auto;left:-160px;top:40%}
+#reviews::after{top:60%}
+#prices::after{top:auto;bottom:-120px}
+#who,#what,#services,#systems,#sites,#process,#faq{overflow:hidden}
+#who::before,#what::before,#services::before,#systems::before,#sites::before,#process::before,#faq::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(194,148,77,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(194,148,77,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%)}
+#who::after,#what::after,#services::after,#systems::after,#sites::after,#process::after,#faq::after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(247,177,21,.14),rgba(194,148,77,.05) 45%,transparent 68%);animation:drift 18s ease-in-out infinite}
+#who::after{right:-180px;top:10%}
+#what::after{left:-200px;top:30%}
+#services::after{right:-200px;bottom:-120px}
+#systems::after{left:-160px;top:-120px}
+#sites::after{right:-160px;top:20%}
+#process::after{left:30%;top:-260px}
+#faq::after{right:-220px;bottom:-200px}
+@keyframes drift{50%{transform:translate(-40px,30px) scale(1.08)}}
+section>.wrap{position:relative;z-index:1}
+
+
+/* ===== dynamic layer (added) ===== */
+header{transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(14,11,14,.9);box-shadow:0 12px 34px rgba(0,0,0,.38)}
+.menu a.active{color:var(--gold);opacity:1}
+.menu a.active::after{width:100%}
+
+/* soft spotlight that follows the mouse on cards */
+.card,.stat,.shot,.review{isolation:isolate}
+.card::after,.stat::after,.review::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(247,177,21,.13),transparent 45%)}
+.stat,.review{position:relative}
+.card:hover::after,.stat:hover::after,.review:hover::after{opacity:1}
+.light .card::after,.review::after{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(194,148,77,.16),transparent 45%)}
+
+/* button shine and click ripple */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);pointer-events:none;z-index:-1}
+.btn:hover::before{animation:btnshine .8s ease}
+@keyframes btnshine{to{left:130%}}
+.ripple{position:absolute;border-radius:50%;transform:scale(0);background:rgba(255,255,255,.45);animation:ripple .65s ease-out forwards;pointer-events:none}
+@keyframes ripple{to{transform:scale(4);opacity:0}}
+
+/* gentle 3D tilt on screenshots */
+.shot{transform-style:preserve-3d;will-change:transform}
+.shot.tilting{transition:transform .08s linear}
+.shot:not(.tilting){transition:transform .5s ease,border-color .3s}
+.zoomable{cursor:zoom-in}
+
+/* staggered reveal */
+.reveal.in{transition-delay:var(--d,0s)}
+
+/* section label line that draws in */
+.label{position:relative}
+.label::after{content:"";height:1px;width:0;background:linear-gradient(90deg,var(--gold),transparent);transition:width 1.1s ease .2s;margin-left:6px}
+.label.lin::after{width:46px}
+
+/* image lightbox */
+.lightbox{position:fixed;inset:0;z-index:300;background:rgba(8,6,8,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+.lightbox.open{display:flex;animation:fade .3s ease}
+.lightbox img{max-width:min(1200px,96vw);max-height:80vh;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6);background:#fff}
+.lightbox p{margin:0;color:var(--offwhite);opacity:.85;text-align:center;max-width:700px}
+.lightbox button{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(247,177,21,.6);background:transparent;color:var(--gold);font-size:22px;cursor:pointer}
+
+/* welcome chat card */
+.chat{position:fixed;left:24px;bottom:24px;z-index:95;width:360px;max-width:calc(100vw - 32px);background:linear-gradient(165deg,#221C22,#141014);border:1px solid rgba(247,177,21,.35);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(247,177,21,.08);color:var(--offwhite);transform:translateY(24px) scale(.97);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s}
+.chat.open{transform:none;opacity:1;pointer-events:auto}
+.chat-head{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.chat-av{position:relative;flex:none}
+.chat-av img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center 12%;border:2px solid var(--gold)}
+.chat-av i{position:absolute;right:0;bottom:2px;width:12px;height:12px;border-radius:50%;background:var(--wa);border:2px solid #1b161b}
+.chat-head b{display:block;font-family:"Space Grotesk";font-size:16px;line-height:1.2}
+.chat-head span{font-size:12.5px;opacity:.7}
+.chat-x{margin-left:auto;background:none;border:0;color:var(--offwhite);opacity:.6;font-size:20px;cursor:pointer;width:34px;height:34px;border-radius:50%}
+.chat-x:hover{opacity:1;background:rgba(255,255,255,.06)}
+.chat-body{padding:16px 18px 6px;max-height:min(52vh,420px);overflow-y:auto}
+.bub{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:4px 16px 16px 16px;padding:11px 14px;font-size:14.5px;line-height:1.5;margin-bottom:10px;animation:fade .35s ease}
+.typing{display:inline-flex;gap:4px;padding:12px 14px;background:rgba(255,255,255,.06);border-radius:4px 16px 16px 16px;margin-bottom:10px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.4;animation:dots 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes dots{30%{opacity:1;transform:translateY(-3px)}}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.quick button{background:transparent;border:1px solid rgba(247,177,21,.55);color:var(--offwhite);font-family:Poppins;font-size:13px;font-weight:500;padding:8px 12px;border-radius:999px;cursor:pointer;transition:.2s;text-align:left}
+.quick button:hover{background:var(--gold);color:var(--charcoal)}
+.chat-foot{display:flex;gap:8px;padding:12px 14px 14px;border-top:1px solid var(--line)}
+.chat-foot input{margin:0;flex:1;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--offwhite);border-radius:999px;padding:11px 16px;font-size:14.5px}
+.chat-foot input:focus{border:1px solid var(--gold);padding:11px 16px}
+.chat-foot input::placeholder{color:rgba(245,242,235,.5)}
+.chat-send{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--wa);color:#fff;cursor:pointer;display:grid;place-items:center}
+.chat-send svg{width:20px;height:20px}
+.chat-note{font-size:11.5px;opacity:.55;padding:0 18px 12px;margin-top:-6px}
+.chat-open{position:fixed;left:24px;bottom:24px;z-index:94;display:none;align-items:center;gap:10px;background:#1b161b;border:1px solid rgba(247,177,21,.45);color:var(--offwhite);border-radius:999px;padding:6px 16px 6px 6px;cursor:pointer;font-family:Poppins;font-size:13.5px;font-weight:500;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.chat-open img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center 12%;border:2px solid var(--gold)}
+.chat-open.show{display:inline-flex;animation:fade .4s ease}
+@media (max-width:900px){
+  .chat{left:12px;right:12px;bottom:92px;width:auto}
+  .chat-open{left:16px;bottom:22px;padding-right:12px}
+  .chat-open span{display:none}
+}
+
+/* responsive */
+@media (max-width:1100px){
+  .menu{gap:18px}.menu a{font-size:13.5px}
+  .nav-cta .btn-line{display:none}
+  .steps{grid-template-columns:repeat(3,1fr);row-gap:32px}.steps::before{display:none}
+  .g3,.g4,.proc{grid-template-columns:repeat(2,1fr)}
+  .sites{grid-template-columns:repeat(3,1fr)}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  section{padding:80px 0}
+  .menu,.nav-cta{display:none}
+  .burger{display:block}
+  .menu.open{display:flex;flex-direction:column;position:fixed;top:78px;left:0;right:0;height:calc(100vh - 78px);overflow-y:auto;background:#0E0B0E;padding:36px 28px;gap:22px;z-index:99}
+  .menu.open>a{font-family:"Space Grotesk";font-size:28px;font-weight:600}
+  .menu.open .m-cta{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+  .hero{padding-top:56px}
+  .hero-grid,.agency-grid,.form-grid,.video-box{grid-template-columns:1fr}
+  .photo-wrap{width:min(340px,86%);margin-top:20px}
+  .f1{left:-18px}.f2{right:-16px}.f3{left:-10px}
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .g2,.g3,.g4,.proc{grid-template-columns:1fr}
+  .panel.on{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;text-align:left}
+  .step{display:grid;grid-template-columns:50px 1fr;gap:0 16px;text-align:left}
+  .step .dot{margin:0;grid-row:span 2}
+  .sites{grid-template-columns:1fr 1fr}
+  .btns .btn{width:100%}
+  .foot{grid-template-columns:1fr}
+  .wa .bubble{display:none}.wa{right:16px;bottom:16px}
+  #toTop{right:21px;bottom:90px}
+  .mock{transform:none}
+}
+@media (min-width:901px){.m-cta{display:none}}
+@media (max-width:520px){.sites{grid-template-columns:1fr}.float{font-size:12px;padding:10px 12px}.float b{font-size:18px}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="spin-glow" id="spinGlow" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Duke and Demand Studios, home"><img src="images/logo.png" alt="Duke and Demand Studios" width="672" height="412"></a>
+    <nav class="menu" id="menu">
+      <a href="#who">Who I help</a>
+      <a href="#what">What I do</a>
+      <a href="#services">Services</a>
+      <a href="#work">My work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#prices">Prices</a>
+      <a href="#faq">FAQ</a>
+      <a href="#check">Contact</a>
+      <div class="m-cta">
+        <a class="btn btn-wa" data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#">Chat with me on WhatsApp</a>
+        <a class="btn btn-line" href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener">Pick a time for a call</a>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-line" href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener">Pick a time</a>
+      <a class="btn btn-gold" href="#check">Get a free check</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="grid-bg"></div>
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <div class="pill"><i></i>Ads &middot; Websites &middot; Funnels &middot; Follow up systems</div>
+      <div class="hi">Hi, I'm Dominic. I've been building for businesses in the US, UK, Canada, Australia, Singapore and Nigeria since 2024.</div>
+      <h1>
+        <span>Your potential customers</span>
+        <span class="outline">are already asking.</span>
+        <span><span class="orbit grad-text">I make sure they pay you.</span></span>
+      </h1>
+      <p class="big">A lead sees your advert, sends "how much?", and you never hear from them again. A patient fixes an appointment and doesn't show up. A customer buys once, likes it, and never comes back. You've already paid for every one of them, with your adverts and your hard work.</p>
+      <p class="big">That's the part I fix. I run the adverts that bring the right customers, build the website or funnel they land on, and set up the replies, reminders and follow up that turn their interest into payment. I follow every step your customers take, from the first time they see you to the day they pay and come back again, and I sort out whatever is stopping them. I use the tools the job needs, but I always start with your business, not the tools.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#check">Check my business for free</a>
+        <a class="btn btn-wa" data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Chat with me on WhatsApp</a>
+        <a class="btn btn-line" href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener">Pick a time for a call</a>
+      </div>
+      <div class="small-line">I keep my client list small on purpose, so you get my full attention, not a junior staff member.</div>
+    </div>
+    <div class="photo-wrap reveal">
+      <div class="arch"><img src="images/dominic.webp" alt="Dominic, founder of Duke and Demand Studios" width="715" height="911"></div>
+      <div class="float f1"><b>152</b>appointments in two days</div>
+      <div class="float f2"><b>Under 30s</b>to reply a new lead</div>
+      <div class="float f3"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br>5.0 reviews on Upwork</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Facebook ads</span><span>Instagram ads</span><span>YouTube ads</span><span>Websites</span><span>Sales funnels</span><span>AI follow up</span><span>WhatsApp automation</span><span>Appointment reminders</span><span>CRM setup</span><span>Dashboards</span><span>Email systems</span><span>Video editing for ads</span>
+    <span>Facebook ads</span><span>Instagram ads</span><span>YouTube ads</span><span>Websites</span><span>Sales funnels</span><span>AI follow up</span><span>WhatsApp automation</span><span>Appointment reminders</span><span>CRM setup</span><span>Dashboards</span><span>Email systems</span><span>Video editing for ads</span>
+  </div>
+</div>
+
+<!-- PROOF -->
+<div class="proof">
+  <div class="wrap proof-grid">
+    <div class="stat reveal"><b class="grad-text" data-count="152">152</b><span>appointments in two days for a skin clinic</span></div>
+    <div class="stat reveal"><b class="grad-text">Under 30s</b><span>to reply on WhatsApp, where patients used to wait up to two days</span></div>
+    <div class="stat reveal"><b class="grad-text" data-count="60" data-suffix="+">60+</b><span>websites built for clients since 2024</span></div>
+    <div class="stat reveal"><b class="grad-text">Your name</b><span>on every account I open. You own everything.</span></div>
+  </div>
+</div>
+
+<!-- WHO -->
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="label">Who I work with</div>
+    <h2 class="reveal">Different businesses, <span class="outline">the same headache</span></h2>
+    <p class="intro reveal">Your customers see you, they ask, and not enough of them pay. Whether you're a clinic in London, an agency in Texas or an estate developer in Lekki, that's the problem I sit down and fix with you. I build websites, funnels, ad campaigns and AI follow up systems, and I put a dashboard on top so you can see exactly what is happening.</p>
+    <div class="grid g2">
+      <div class="card reveal">
+        <div class="tag">Businesses abroad</div>
+        <h3>Clinics, med spas and service businesses</h3>
+        <p>You're in the US, UK, Canada or Australia, and enquiries are coming in. But replies take too long, appointments sit empty and patients don't come back. I set up the replies, the reminders and the follow up, and I work your hours, not mine.</p>
+        <div class="build"><b>What I build for you:</b> websites, appointment pages, WhatsApp and website assistants, reminder and aftercare systems, review requests and a dashboard of your appointments.</div>
+      </div>
+      <div class="card reveal">
+        <div class="tag">Marketing agencies</div>
+        <h3>The quiet partner behind your clients</h3>
+        <p>You bring in the leads, then your client asks why they're not turning into sales. That part is my work. I handle everything after the click, under your brand, with your logo on the reports. I never contact your clients directly, and I'll put that in writing.</p>
+        <div class="build"><b>What I build for you:</b> funnels and landing pages, CRM and GoHighLevel setups, lead follow up automations, white label reports and dashboards for your clients.</div>
+      </div>
+      <div class="card reveal">
+        <div class="tag">Real estate in Nigeria</div>
+        <h3>Estate developers and realtors</h3>
+        <p>I run your Facebook, Instagram and YouTube ad campaigns to the right buyers, including Nigerians living abroad. Then I set up the follow up, so the leads who ask for the price end up coming for inspection, on site or on video, and paying.</p>
+        <div class="build"><b>What I build for you:</b> lead ads and YouTube ads, WhatsApp follow up for every lead, a lead tracker your sales team updates, and a weekly report of leads, inspections and payments.</div>
+      </div>
+      <div class="card reveal">
+        <div class="tag">Any business</div>
+        <h3>You want more customers from what you already have</h3>
+        <p>If your customers already know about you and you want more of them to buy, talk to me. Tell me what you sell and who buys it, and I'll tell you honestly whether I can help. If I can't, I'll say so.</p>
+        <div class="build"><b>What I build for you:</b> websites and online stores, sales funnels, email follow up, AI automations, and dashboards built on Google Sheets, SQL and self hosted tools.</div>
+      </div>
+    </div>
+    <div class="chip-row reveal">
+      <a data-wa="Hello Dominic, I need help with a website." href="#">Websites</a>
+      <a data-wa="Hello Dominic, I need help with a sales funnel." href="#">Sales funnels</a>
+      <a data-wa="Hello Dominic, I need help with Facebook and Instagram ads." href="#">Facebook and Instagram ads</a>
+      <a data-wa="Hello Dominic, I need help with YouTube ads." href="#">YouTube ads</a>
+      <a data-wa="Hello Dominic, I need help with AI automation for my follow up." href="#">AI follow up automation</a>
+      <a data-wa="Hello Dominic, I need help with a dashboard for my business." href="#">Dashboards</a>
+      <a data-wa="Hello Dominic, I'd like to talk about SQL, Docker and self hosted tools for my business." href="#">SQL, Docker and self hosted tools</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="light" id="problems">
+  <div class="wrap">
+    <div class="label">What's really happening</div>
+    <h2 class="reveal">Here's where your customers are walking away</h2>
+    <p class="intro reveal">When your leads show interest and still don't pay, it's usually one of these. Have a look and see which one sounds like your business.</p>
+    <div class="grid g3">
+      <div class="card reveal"><h3>They searched for you, and found someone else</h3><p>A potential customer types what you sell into Google, Instagram or ChatGPT. Your competitor shows up with reviews and clear prices. You don't show up at all, or your old details do.</p></div>
+      <div class="card reveal"><h3>They saw your advert, and didn't trust it</h3><p>The price in the video is different from the caption. The promo date has already passed. There's no clear next step. So the lead moves on to the next advert.</p></div>
+      <div class="card reveal"><h3>They sent a message, and waited</h3><p>It's 9:40pm and she's finally ready. Nobody replies until the next afternoon, and by then she's gone with whoever answered first.</p></div>
+      <div class="card reveal"><h3>They fixed a time, and never showed up</h3><p>An appointment, a consultation, an inspection. Life happened and nobody reminded him the day before. The slot stayed empty, and nobody called to ask why.</p></div>
+      <div class="card reveal"><h3>They came once, and never came back</h3><p>She was happy with the result. But nobody checked on her or told her when to come again, so months later she tried somewhere else.</p></div>
+      <div class="card reveal"><h3>You're paying for adverts, and nobody can tell you what came back</h3><p>The money goes out every month. You just don't know which advert brought the customers who actually paid.</p></div>
+    </div>
+    <p class="closing reveal">Nobody complains when this happens. Nobody leaves a bad review. Your potential customers just quietly go somewhere else, and you never even know they were interested. <strong>That's money you already spent, going to another business.</strong></p>
+    <div class="center"><a class="btn btn-gold" href="#check">Find out which one is happening to me</a></div>
+  </div>
+</section>
+
+<!-- WHAT I ACTUALLY DO -->
+<section id="what">
+  <div class="wrap">
+    <div class="center">
+      <div class="label">What I actually do</div>
+      <h2 class="reveal">Here's exactly what happens <span class="orbit grad-text">when you work with me</span></h2>
+      <p class="intro reveal">I know you've heard "I'll get you more customers" before. So instead of big talk, here is the work itself, step by step, for your kind of business. Pick yours.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="t1" role="tab">Clinics and appointment businesses</button>
+      <button class="tab" data-tab="t2" role="tab">Real estate</button>
+      <button class="tab" data-tab="t3" role="tab">Marketing agencies</button>
+      <button class="tab" data-tab="t4" role="tab">Online stores and any business</button>
+    </div>
+
+    <div class="panel on" id="t1">
+      <ol class="flow">
+        <li><b>I study how your patients come in</b><p>I read your WhatsApp chats, your reviews and your adverts, so I hear how your patients describe their problems in their own words, and where they go quiet.</p></li>
+        <li><b>I make sure every patient gets a reply in seconds</b><p>A WhatsApp and website assistant answers from your own approved prices and answers, any time of day. Anything medical goes straight to your staff, never to the bot.</p></li>
+        <li><b>I turn the chat into an appointment</b><p>The assistant collects the right details and sends a simple link to pick a time, so nobody has to go back and forth.</p></li>
+        <li><b>I stop the empty slots</b><p>Reminders go out the day before and on the morning of the appointment, with an easy way to change the time instead of simply not showing up.</p></li>
+        <li><b>I bring them back</b><p>Aftercare check ins, reminders for patients who didn't finish a treatment, and a review request after every visit.</p></li>
+        <li><b>I show you what came back</b><p>A dashboard with your enquiries, appointments, show ups and returning patients, so you can see where every patient came from.</p></li>
+      </ol>
+      <div class="result-box reveal">
+        <h3>What you end up with</h3>
+        <ul>
+          <li>Every enquiry answered quickly, day or night</li>
+          <li>Fewer empty appointment slots</li>
+          <li>Patients who come back and leave reviews</li>
+          <li>One screen that shows what your adverts really brought</li>
+        </ul>
+        <p style="opacity:.85">This is how a skin clinic got 152 appointments in two days, with replies going from up to two days to under 30 seconds.</p>
+        <a class="btn btn-gold" data-wa="Hello Dominic, I run a clinic and I'd like you to look at how we handle our patients." href="#">Talk to me about my clinic</a>
+      </div>
+    </div>
+
+    <div class="panel" id="t2">
+      <ol class="flow">
+        <li><b>I check your current adverts first</b><p>I look at your adverts in the Meta Ad Library: the price, the date, the video, the caption and the next step. Old prices and missing details are usually the first things costing you leads.</p></li>
+        <li><b>I run the right campaigns</b><p>Facebook and Instagram lead ads, click to WhatsApp ads and YouTube ads, shown to buyers who can actually pay, including Nigerians in the UK, US and Canada.</p></li>
+        <li><b>I qualify every lead</b><p>The lead form asks the questions your sales team needs: budget, when they want to buy, and whether they're in Nigeria or abroad. So your team talks to serious buyers first.</p></li>
+        <li><b>Every lead gets a reply fast</b><p>A first WhatsApp message goes out straight away, then your sales person takes over with a guide on exactly what to say.</p></li>
+        <li><b>I follow up until they come for inspection</b><p>Site videos, answers to their fears about land and documents, and a clear invitation to a video or on site inspection. Diaspora buyers take time, so the follow up keeps going.</p></li>
+        <li><b>You get a weekly report</b><p>Leads, cost per lead, replies, inspections and payments, with the advert results separate from the sales team results, so you know exactly where each lead stands.</p></li>
+      </ol>
+      <div class="result-box reveal">
+        <h3>What you end up with</h3>
+        <ul>
+          <li>Adverts with correct prices, clear details and a next step</li>
+          <li>Qualified leads, not just "how much?" messages</li>
+          <li>A sales team that knows exactly what to say</li>
+          <li>Clear proof of which advert brought inspections and payments</li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Hello Dominic, I'm in real estate and I'd like you to look at my adverts and follow up." href="#">Talk to me about my estate</a>
+      </div>
+    </div>
+
+    <div class="panel" id="t3">
+      <ol class="flow">
+        <li><b>You send me one client</b><p>I start with a free check on that client, so you can see the quality of my work before you pay me anything.</p></li>
+        <li><b>We agree the scope in writing</b><p>What I'll do, the price and the dates. Plus a written promise that I never contact your clients directly.</p></li>
+        <li><b>I build inside your tools</b><p>Funnels, GoHighLevel, CRM, WhatsApp follow up, reminders, review requests, whatever the client needs, inside the accounts you already use.</p></li>
+        <li><b>Everything carries your name</b><p>Your logo on the reports, your name on the emails. Your client sees your agency doing great work.</p></li>
+        <li><b>You get white label reports</b><p>Weekly or monthly reports showing leads, replies, appointments and sales, ready to send to your client.</p></li>
+      </ol>
+      <div class="result-box reveal">
+        <h3>What you end up with</h3>
+        <ul>
+          <li>Answers when your clients ask "why aren't these leads buying?"</li>
+          <li>Clients who stay longer because they see results</li>
+          <li>Extra services to offer, without hiring</li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Hello Dominic, I run an agency and I'd like to talk about white label work." href="#">Talk to me about my agency</a>
+      </div>
+    </div>
+
+    <div class="panel" id="t4">
+      <ol class="flow">
+        <li><b>I look at your store or website the way your customers do</b><p>On their phones, from the advert to the checkout, so I see exactly where they stop.</p></li>
+        <li><b>I fix what makes them hesitate</b><p>Clear product pages, honest prices, delivery details, reviews and a simple checkout on Shopify, WordPress, Squarespace or whatever you use.</p></li>
+        <li><b>I bring the right customers in</b><p>Facebook, Instagram and YouTube ads, plus Google search basics, so the right customers find you.</p></li>
+        <li><b>I follow up with those who didn't buy</b><p>Email and WhatsApp follow up for abandoned carts and enquiries, so a "maybe" gets a second chance.</p></li>
+        <li><b>I bring past customers back</b><p>Offers, new arrivals and reminders to customers who already trust you.</p></li>
+      </ol>
+      <div class="result-box reveal">
+        <h3>What you end up with</h3>
+        <ul>
+          <li>A website or store that makes buying easy</li>
+          <li>Adverts that bring customers who can pay</li>
+          <li>Follow up that turns "maybe" into "yes"</li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Hello Dominic, I'd like you to look at my website or online store." href="#">Talk to me about my business</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW (journey) -->
+<section class="light" id="how">
+  <div class="wrap">
+    <div class="label">How I fix it</div>
+    <h2 class="reveal">Other freelancers look after one part. <span class="outline">I look after the whole journey.</span></h2>
+    <p class="intro reveal">Your ad person looks after the adverts. Your web designer looks after the website. After that, nobody is really watching. I check every step, find the weakest one, and fix that first.</p>
+    <div class="steps">
+      <div class="step reveal"><div class="dot">1</div><h3>Getting found</h3><p>The right details about you, wherever your customers search</p></div>
+      <div class="step reveal"><div class="dot">2</div><h3>The right adverts</h3><p>Adverts that reach customers who can actually buy</p></div>
+      <div class="step reveal"><div class="dot">3</div><h3>Replying fast</h3><p>Every enquiry answered quickly, by the right person</p></div>
+      <div class="step reveal"><div class="dot">4</div><h3>Getting them in</h3><p>Reminders, so appointments and inspections don't go empty</p></div>
+      <div class="step reveal"><div class="dot">5</div><h3>Bringing them back</h3><p>Follow up that turns one visit into a regular customer</p></div>
+      <div class="step reveal"><div class="dot">6</div><h3>Knowing what works</h3><p>Clear proof of which advert brought paying customers</p></div>
+    </div>
+    <div class="note-box reveal">The tools change every year as better ones come out, and I keep learning them. Your customers' journey doesn't change. <strong>That's what I'm loyal to.</strong></div>
+    <div class="center"><a class="btn btn-gold" href="#check">Which step needs work first? Let me check</a></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="label">Services</div>
+    <h2 class="reveal">What I build for you</h2>
+    <p class="intro reveal">Tap any service to chat with me about it on WhatsApp. No forms, no waiting. If you'd rather talk face to face, <a href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener" style="color:var(--gold)">pick a time for a call</a>.</p>
+    <div class="grid g3">
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about Facebook and Instagram ad campaigns." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l14-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></div><h3>Facebook and Instagram ad campaigns</h3><p>Lead ads, click to WhatsApp ads and retargeting, set up with the Meta Pixel and Conversions API, and measured by the customers who paid, not by likes.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about YouTube ads." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></div><h3>YouTube ads</h3><p>Video ad campaigns through Google Ads, shown to the right audience at home and abroad, with a clear next step to WhatsApp or a short form.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about a new website." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg></div><h3>Websites and online stores</h3><p>Websites that answer your customers' real worries and make it easy to reach you or buy. WordPress, Shopify, Squarespace, Kajabi, Wix, Showit and more.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about a sales funnel or landing page." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div><h3>Sales funnels and landing pages</h3><p>One page, one offer, one clear next step. Built on Systeme.io, GoHighLevel, Kajabi or WordPress, with email follow up behind it.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about AI automation for my replies and follow up." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div><h3>AI automation and follow up systems</h3><p>Assistants that reply in seconds on WhatsApp and your website, and follow ups that go out by themselves, with a real person stepping in when it matters. Built with ManyChat, OpenAI, Make.com and n8n.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about appointment and reminder systems." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4M8 14l2.5 2.5L16 12"/></svg></div><h3>Appointment and reminder systems</h3><p>A simple way for customers to pick a time, then reminders by WhatsApp, text or email, so appointments and inspections don't go empty.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about a CRM or lead tracker." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 7h5M17 11h5M17 15h3"/></svg></div><h3>CRM and lead tracking</h3><p>Every lead in one place with where they came from, what they asked and what happens next. GoHighLevel, CRM tools or a clean Google Sheets tracker.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about a dashboard for my business." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Dashboards and reports</h3><p>Enquiries, appointments, sales and cost per customer on one screen. Built on Google Sheets, Metabase and SQL databases like Postgres.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about email systems." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Email systems</h3><p>Welcome emails, follow ups, newsletters and offers to past customers, set up in Brevo or the tool you already use.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about getting found on Google." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Getting found on Google and AI search</h3><p>Google Business Profile, correct details everywhere online, search basics, and checking what ChatGPT and other AI tools say about you.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about video editing for my ads." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M16 10l6-3v10l-6-3z"/></svg></div><h3>Video editing for adverts</h3><p>Advert videos cut short, with captions and a clear message in the first seconds, ready for Facebook, Instagram, TikTok and YouTube.</p><span class="go">Chat about this</span></a>
+      <a class="card reveal" data-wa="Hello Dominic, I'd like to talk about self hosted tools, SQL or Docker for my business." href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h3>Data and self hosted systems</h3><p>Self hosted automation with n8n, SQL databases, Docker and Linux servers, for businesses that want to own their data and cut monthly software bills.</p><span class="go">Chat about this</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="light" id="tools">
+  <div class="wrap">
+    <div class="label">The tools I use</div>
+    <h2 class="reveal">No secrets. Here's what I work with.</h2>
+    <p class="intro reveal">I'll always tell you what I'm using and why, and every account is opened in your name, so you're never stuck with me. If you already have tools that work, I'll use those. I won't sell you software you don't need. Tap any tool to ask me about it.</p>
+    <div class="grid g3">
+      <div class="card reveal"><h3>Websites and pages</h3><p>Pages that answer your customers' real worries and make it easy to reach you.</p>
+        <div class="chips"><a data-tool="WordPress" href="#">WordPress</a><a data-tool="Elementor" href="#">Elementor</a><a data-tool="Shopify" href="#">Shopify</a><a data-tool="Webflow" href="#">Webflow</a><a data-tool="Squarespace" href="#">Squarespace</a><a data-tool="Wix" href="#">Wix</a><a data-tool="Showit" href="#">Showit</a><a data-tool="GoDaddy" href="#">GoDaddy</a><a data-tool="Kajabi" href="#">Kajabi</a><a data-tool="Systeme.io" href="#">Systeme.io</a><a data-tool="Cloudflare Pages" href="#">Cloudflare Pages</a></div></div>
+      <div class="card reveal"><h3>Adverts</h3><p>Adverts set up properly, shown to the right customers, and measured by who pays, not by likes.</p>
+        <div class="chips"><a data-tool="Meta Ads Manager" href="#">Meta Ads Manager</a><a data-tool="Facebook and Instagram ads" href="#">Facebook and Instagram ads</a><a data-tool="lead forms" href="#">Lead forms</a><a data-tool="click to WhatsApp ads" href="#">Click to WhatsApp ads</a><a data-tool="Google Ads" href="#">Google Ads</a><a data-tool="YouTube ads" href="#">YouTube ads</a><a data-tool="the Meta Ad Library" href="#">Meta Ad Library</a><a data-tool="the Meta Pixel" href="#">Meta Pixel</a><a data-tool="the Conversions API" href="#">Conversions API</a></div></div>
+      <div class="card reveal"><h3>Replies and follow up</h3><p>Fast first replies at any time of day, with a real person stepping in when it matters.</p>
+        <div class="chips"><a data-tool="WhatsApp Business" href="#">WhatsApp Business</a><a data-tool="ManyChat" href="#">ManyChat</a><a data-tool="OpenAI" href="#">OpenAI</a><a data-tool="Make.com" href="#">Make.com</a><a data-tool="n8n" href="#">n8n</a><a data-tool="Brevo" href="#">Brevo</a><a data-tool="GoHighLevel" href="#">GoHighLevel</a><a data-tool="API integrations" href="#">API integrations</a></div></div>
+      <div class="card reveal"><h3>Appointments and forms</h3><p>An easy way to pick a time, and reminders so nobody forgets.</p>
+        <div class="chips"><a data-tool="Calendly" href="#">Calendly</a><a data-tool="Tally" href="#">Tally</a><a data-tool="Google Calendar" href="#">Google Calendar</a><a data-tool="Google Meet" href="#">Google Meet</a><a data-tool="my clinic software" href="#">Your clinic software</a></div></div>
+      <div class="card reveal"><h3>Tracking and reports</h3><p>Every enquiry tracked from the first message to payment, on one simple screen.</p>
+        <div class="chips"><a data-tool="Google Sheets" href="#">Google Sheets</a><a data-tool="Google Workspace" href="#">Google Workspace</a><a data-tool="lead trackers" href="#">Lead trackers</a><a data-tool="Metabase" href="#">Metabase</a><a data-tool="dashboards" href="#">Dashboards</a><a data-tool="weekly reports" href="#">Weekly reports</a></div></div>
+      <div class="card reveal"><h3>Data and self hosted tools</h3><p>For businesses that want to own their data and run their own systems.</p>
+        <div class="chips"><a data-tool="SQL" href="#">SQL</a><a data-tool="Postgres" href="#">Postgres</a><a data-tool="Docker" href="#">Docker</a><a data-tool="Linux servers" href="#">Linux</a><a data-tool="self hosted n8n" href="#">Self hosted n8n</a></div></div>
+      <div class="card reveal"><h3>Videos and design for adverts</h3><p>Advert videos cut short, with captions and a clear message in the first seconds.</p>
+        <div class="chips"><a data-tool="Canva" href="#">Canva</a><a data-tool="video editing" href="#">Video editing</a><a data-tool="captions" href="#">Captions</a><a data-tool="short clips" href="#">Short clips</a></div></div>
+      <div class="card reveal"><h3>Courses and memberships</h3><p>Course platforms your students can follow step by step.</p>
+        <div class="chips"><a data-tool="Kajabi" href="#">Kajabi</a><a data-tool="course platforms" href="#">Course platforms</a><a data-tool="webinars" href="#">Webinars</a></div></div>
+      <div class="card reveal"><h3>Skills I bring to every job</h3><p>The thinking behind the tools.</p>
+        <div class="chips"><span>Sales and marketing psychology</span><span>Copywriting</span><span>Business process automation</span><span>CRM automation</span><span>Chatbot development</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEMS BEHIND THE SCENES -->
+<section id="systems">
+  <div class="wrap">
+    <div class="label">Behind the scenes</div>
+    <h2 class="reveal">Real systems I've built</h2>
+    <p class="intro reveal">Screenshots from systems I've built and run. Private details are blurred to protect my clients and their customers.</p>
+    <div class="carousel">
+      <div class="rail" id="sysRail">
+        <div class="shot"><img src="images/systems/clinic-board.webp" alt="Clinic system board showing how enquiries, appointments and follow ups connect" loading="lazy"><div class="cap"><b>The clinic system, end to end</b><span>How every enquiry moves from first message to appointment and aftercare</span></div></div>
+        <div class="shot"><img src="images/systems/whatsapp.webp" alt="WhatsApp assistant replying to a clinic enquiry" loading="lazy"><div class="cap"><b>WhatsApp assistant</b><span>Replies in under 30 seconds and passes anything medical to staff</span></div></div>
+        <div class="shot"><img src="images/systems/make-scenario.webp" alt="Make.com scenario connecting forms, sheets and emails" loading="lazy"><div class="cap"><b>Make.com automation</b><span>New appointments go to the tracker, the doctor and the patient at once</span></div></div>
+        <div class="shot"><img src="images/systems/patient-tracker.webp" alt="Patient tracker in Google Sheets with private details blurred" loading="lazy"><div class="cap"><b>Patient tracker</b><span>Every patient, their status and their next step in one sheet</span></div></div>
+        <div class="shot"><img src="images/systems/todays-actions.webp" alt="Today's actions list with private details blurred" loading="lazy"><div class="cap"><b>Today's follow ups</b><span>The follow ups due today, with the message already written</span></div></div>
+        <div class="shot"><img src="images/systems/brevo.webp" alt="Brevo email campaign results" loading="lazy"><div class="cap"><b>Email follow up</b><span>A retargeting email campaign for past patients in Brevo</span></div></div>
+        <div class="shot"><img src="images/systems/estate-ads-round1.webp" alt="Facebook lead ad results, first round" loading="lazy"><div class="cap"><b>Estate lead ads, first round</b><span>14 leads from buyers in the UK in eight days</span></div></div>
+        <div class="shot"><img src="images/systems/estate-locations.webp" alt="Where the estate ads were shown: England, Scotland, Wales and Northern Ireland" loading="lazy" style="object-fit:contain;background:#fff"><div class="cap"><b>Where the estate ads reached</b><span>Facebook and Instagram placements, and buyers across the UK</span></div></div>
+        <div class="shot"><img src="images/systems/n8n-run.webp" alt="n8n workflow run" loading="lazy"><div class="cap"><b>Self hosted n8n workflow</b><span>Automation running on my own server, connected to a SQL database</span></div></div>
+        <div class="shot"><img src="images/systems/metabase.webp" alt="Metabase dashboard" loading="lazy"><div class="cap"><b>Metabase dashboard</b><span>Results pulled from the database onto one screen</span></div></div>
+      </div>
+      <div class="c-nav"><button data-rail="sysRail" data-dir="-1" aria-label="Previous">&#8592;</button><button data-rail="sysRail" data-dir="1" aria-label="Next">&#8594;</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="light" id="work">
+  <div class="wrap">
+    <div class="label">My work</div>
+    <h2 class="reveal">Real work for real businesses</h2>
+    <p class="intro reveal">Where I can share results, I have. Where I can't, I've told you exactly what I built. I keep my clients' names private unless they say otherwise.</p>
+    <div class="grid g3 work">
+      <div class="card reveal">
+        <img src="images/systems/whatsapp.webp" alt="WhatsApp assistant replying to a clinic enquiry">
+        <div class="in">
+          <div class="tag">Skin clinic, Nigeria</div>
+          <h3>152 appointments in two days</h3>
+          <p>Patients used to wait up to two days for a reply on WhatsApp. I set up an assistant that replies in under 30 seconds, answers the usual questions and passes anything medical straight to the staff.</p>
+          <p class="result">It also taught me a hard lesson. The tracker got 209 reminder messages ready for the staff, and only one was sent. So now I make follow ups go out by themselves, and only alert staff when a person really needs to step in.</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="images/work/estate-ads.webp" alt="Facebook lead ad results: 24 leads at about 2,000 naira per lead">
+        <div class="in">
+          <div class="tag">Estate developer, Lagos</div>
+          <h3>Lead adverts for a luxury estate</h3>
+          <p>I set up and ran their Facebook lead adverts for Nigerians living abroad, then wrote the follow up guide their sales team uses to turn enquiries into video inspections and payments.</p>
+          <p class="result">Over two rounds, the adverts brought 38 leads from buyers in the UK. In the second round, the cost per lead came down from about &#8358;2,900 to about &#8358;2,000.</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img src="images/work/nemt-course.webp" alt="NEMT Empire course platform: course page, curriculum, pricing and student reviews" style="object-position:center top">
+        <div class="in">
+          <div class="tag">Education, USA</div>
+          <h3>A course platform in two languages</h3>
+          <p>I built Joe Padilla's course platform in English and Spanish, teaching students how to start a medical transport business. I still look after it today.</p>
+          <p class="result"><a href="https://nemtempire.com/" target="_blank" rel="noopener" style="color:var(--bronze);font-weight:600">Visit nemtempire.com &#8599;</a></p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:26px;margin:64px 0 22px">More websites I've built</h3>
+    <div class="carousel">
+      <div class="rail" id="workRail">
+        <div class="shot"><img src="images/work/agbenyo.webp" alt="Agbenyo Foundation website pages" loading="lazy"><div class="cap"><b>Agbenyo Foundation</b><span>Charity website, USA and Ghana</span><br><a href="https://agbenyofoundation.org/" target="_blank" rel="noopener">View the live site &#8599;</a></div></div>
+        <div class="shot"><img src="images/work/nemt-vans.webp" alt="NEMT Empire van sales pages" loading="lazy"><div class="cap"><b>NEMT Empire</b><span>Course platform and van sales pages, USA</span><br><a href="https://nemtempire.com/" target="_blank" rel="noopener">View the live site &#8599;</a></div></div>
+        <div class="shot"><img src="images/work/travel.webp" alt="Travel agency website pages" loading="lazy"><div class="cap"><b>Peacock Travels</b><span>Travel agency website</span></div></div>
+        <div class="shot"><img src="images/work/travel-mobile.webp" alt="Travel website on mobile" loading="lazy"><div class="cap"><b>Travel website, mobile view</b><span>Built to work beautifully on phones</span></div></div>
+        <div class="shot"><img src="images/work/mxm.webp" alt="MXM Performance online store" loading="lazy"><div class="cap"><b>MXM Performance</b><span>Car parts online store</span></div></div>
+        <div class="shot"><img src="images/work/swimwear.webp" alt="Swimwear boutique store" loading="lazy"><div class="cap"><b>Swimwear boutique</b><span>Shopify store with a premium look</span></div></div>
+        <div class="shot"><img src="images/work/shopify-theme.webp" alt="Shopify store with custom theme" loading="lazy"><div class="cap"><b>Custom Shopify theme</b><span>Theme customisation and product pages</span></div></div>
+        <div class="shot"><img src="images/work/auto-store.webp" alt="Automotive online store" loading="lazy"><div class="cap"><b>Automotive store</b><span>Shopify store with flash sales and categories</span></div></div>
+        <div class="shot"><img src="images/work/fashion.webp" alt="Fashion online store" loading="lazy"><div class="cap"><b>Fashion store</b><span>Shopify metafields and custom sections</span></div></div>
+        <div class="shot"><img src="images/work/ecommerce.webp" alt="Home decor online store" loading="lazy"><div class="cap"><b>Online store</b><span>Ecommerce website design</span></div></div>
+        <div class="shot"><img src="images/work/dark-store.webp" alt="Dark themed online store" loading="lazy"><div class="cap"><b>Coffee brand store</b><span>Dark, bold storefront design</span></div></div>
+        <div class="shot"><img src="images/work/susan-david.webp" alt="Speaker and author website" loading="lazy"><div class="cap"><b>Speaker and author website</b><span>Personal brand website</span></div></div>
+        <div class="shot"><img src="images/work/economists.webp" alt="Professional association website" loading="lazy"><div class="cap"><b>Professional association</b><span>Members and leadership pages</span></div></div>
+        <div class="shot"><img src="images/work/uk-agency.webp" alt="Agency website pages" loading="lazy"><div class="cap"><b>Agency website</b><span>Website design, UK</span></div></div>
+        <div class="shot"><img src="images/work/personal-brand.webp" alt="Personal brand website" loading="lazy"><div class="cap"><b>Personal brand website</b><span>Services and portfolio pages</span></div></div>
+        <div class="shot"><img src="images/work/shopify-sales.webp" alt="Shopify store sales dashboard" loading="lazy"><div class="cap"><b>Shopify results</b><span>A client's store analytics after the work</span></div></div>
+      </div>
+      <div class="c-nav"><button data-rail="workRail" data-dir="-1" aria-label="Previous">&#8592;</button><button data-rail="workRail" data-dir="1" aria-label="Next">&#8594;</button></div>
+    </div>
+    <p class="closing reveal">I've also built online stores, charity websites and coaching websites for clients in the US, UK, Canada, Australia and Singapore. You can read what my clients say on <a href="https://www.upwork.com/freelancers/dominict6" target="_blank" rel="noopener" style="color:var(--bronze);font-weight:600">my Upwork profile</a>.</p>
+  </div>
+</section>
+
+<!-- SITE LINKS -->
+<section id="sites">
+  <div class="wrap">
+    <div class="label">See for yourself</div>
+    <h2 class="reveal">Websites I've worked on. <span class="outline">Click and look.</span></h2>
+    <p class="intro reveal">Some I built from scratch, some I redesigned, fixed or moved to a new platform. Open any of them and have a look around.</p>
+    <!--
+      ADD MORE SITES HERE: copy one line below and change the link and the name.
+      Only add websites you really built, redesigned, fixed or worked on.
+    -->
+    <div class="sites reveal">
+      <a href="https://nemtempire.com/" target="_blank" rel="noopener"><span>NEMT Empire<small>nemtempire.com</small></span></a>
+      <a href="https://www.nemtempireacadamy.com/nemt-course" target="_blank" rel="noopener"><span>NEMT Empire Academy<small>nemtempireacadamy.com</small></span></a>
+      <a href="https://agbenyofoundation.org/" target="_blank" rel="noopener"><span>Agbenyo Foundation<small>agbenyofoundation.org</small></span></a>
+      <a href="https://tonesbycocoa.com/" target="_blank" rel="noopener"><span>Tones by Cocoa<small>tonesbycocoa.com</small></span></a>
+      <a href="https://optimalhomerehab.com/" target="_blank" rel="noopener"><span>Optimal Home Rehab<small>optimalhomerehab.com</small></span></a>
+      <a href="https://palmadusa.com/" target="_blank" rel="noopener"><span>PalmaDuSa<small>palmadusa.com</small></span></a>
+      <a href="https://www.autodads.com/" target="_blank" rel="noopener"><span>AutoDads<small>autodads.com</small></span></a>
+      <a href="https://www.canadiangroupofeconomists.com/" target="_blank" rel="noopener"><span>Canadian Group of Economists<small>canadiangroupofeconomists.com</small></span></a>
+      <a href="https://www.susandavid.com/" target="_blank" rel="noopener"><span>Susan David<small>susandavid.com</small></span></a>
+      <a href="https://www.melisaliberman.com/" target="_blank" rel="noopener"><span>Melisa Liberman<small>melisaliberman.com</small></span></a>
+      <a href="https://monda-omer.myshopify.com/" target="_blank" rel="noopener"><span>Omer's store<small>monda-omer.myshopify.com</small></span></a>
+      <a href="https://solutions.dukeanddemandstudios.com/aura-project/" target="_blank" rel="noopener"><span>Aura project<small>solutions.dukeanddemandstudios.com</small></span></a>
+    </div>
+    <div class="center" style="margin-top:36px"><a class="btn btn-wa" data-wa="Hello Dominic, I looked at the websites you've worked on and I'd like something like that for my business." href="#">I want something like this</a></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="light" id="reviews">
+  <div class="wrap">
+    <div class="label">Reviews</div>
+    <h2 class="reveal">Don't just take my word for it</h2>
+    <p class="intro reveal">These are real reviews from my clients on Upwork, word for word. <a href="https://www.upwork.com/freelancers/dominict6" target="_blank" rel="noopener" style="color:var(--bronze);font-weight:600">Read them all on my Upwork profile &#8599;</a></p>
+    <div class="carousel">
+      <div class="rail" id="revRail">
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I had the pleasure of working with Dominic on my web project, and the experience was outstanding. From the very beginning, he was attentive to every detail and always available.</p><div class="who"><b>WordPress and Elementor website</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Dominic was absolutely terrific! He went above and beyond in designing a website on Wix which is very professional. He did it very quickly and exactly to the specification. Highly recommend Dominic who is terrific to work with!</p><div class="who"><b>Website build</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>An excellent person to work with. Great communication, he is always available and does a great job. I recommend him to anyone doing a course or also building.</p><div class="who"><b>Kajabi course selling platform</b><span>Upwork client &middot; 5.0 &middot; one year project</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I had a fantastic experience working with Thompson on my Shopify project. He was highly professional, detail oriented, and delivered everything exactly as promised. He improved my store's layout, optimized navigation, and enhanced the overall user experience. I highly recommend Thompson to anyone looking for a Shopify expert.</p><div class="who"><b>Ahmad</b><span>Ecommerce store owner</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Dominic is a very knowledgable programer. I'm very satisfied with his work. Job was delivered on time and he was professional throught the project. Will definetelty use his services again in the future.</p><div class="who"><b>Squarespace page with A to Z menu</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>His professionalism, responsiveness, and attention to detail made the process seamless. I look forward to collaborating with him again on future projects.</p><div class="who"><b>Web design</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Dominic is excellent. Very knowledgeable and very creative. High recommendation!</p><div class="who"><b>GoDaddy website</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>He is easy to work with, respectful and always ready to work.</p><div class="who"><b>Website design and maintenance</b><span>Upwork client &middot; 5.0</span></div></div>
+        <div class="review"><div class="q">&ldquo;</div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Great work !!</p><div class="who"><b>Shopify and WordPress brand design</b><span>Upwork client &middot; 5.0</span></div></div>
+      </div>
+      <div class="c-nav"><button data-rail="revRail" data-dir="-1" aria-label="Previous">&#8592;</button><button data-rail="revRail" data-dir="1" aria-label="Next">&#8594;</button></div>
+    </div>
+
+    <div class="video-box">
+      <div class="reveal">
+        <div class="label">Video review</div>
+        <h3 style="font-size:clamp(24px,3vw,34px);margin-bottom:14px">Hear it from a client</h3>
+        <p style="opacity:.85">Lea, founder of the Agbenyo Foundation, a charity working in Ghana and run from the US, talks about working with me. Press play.</p>
+        <a class="btn btn-line" href="https://drive.google.com/file/d/10sbbVcHxGwCvrXJRHBdzyjEUSMbjIpu_/view" target="_blank" rel="noopener">Open the video in a new tab</a>
+      </div>
+      <!-- To show a different video, replace the link inside src="" below. For Google Drive, use the /preview ending. For YouTube, use https://www.youtube.com/embed/VIDEO_ID -->
+      <div class="video-frame reveal"><iframe src="https://drive.google.com/file/d/10sbbVcHxGwCvrXJRHBdzyjEUSMbjIpu_/preview" title="Video review from Lea, Agbenyo Foundation" allow="autoplay; fullscreen" loading="lazy" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="center">
+      <div class="label">How we work together</div>
+      <h2 class="reveal">Simple, clear, <span class="grad-text">no stories</span></h2>
+    </div>
+    <div class="proc">
+      <div class="card reveal"><div class="n grad-text">01</div><h3>I listen before I build</h3><p>Before I touch anything, I learn how your business really runs: how enquiries come in, who replies, and why some customers go quiet.</p></div>
+      <div class="card reveal"><div class="n grad-text">02</div><h3>I find the weakest step</h3><p>I check every step and show you, in plain language, where the problem is biggest. We fix that one first.</p></div>
+      <div class="card reveal"><div class="n grad-text">03</div><h3>I build the fix</h3><p>Adverts, website, replies, reminders, follow up or dashboard. Everything is set up in your name, so you own it completely.</p></div>
+      <div class="card reveal"><div class="n grad-text">04</div><h3>I show you before and after</h3><p>Clear results every week or month, so you can see exactly what changed and what we do next.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="light" id="prices">
+  <div class="wrap">
+    <div class="label">Where to start</div>
+    <h2 class="reveal">Not sure what you need? Start here.</h2>
+    <p class="intro reveal">Every price is confirmed in writing before any work starts. No surprises, no hidden charges.</p>
+    <div class="grid g3">
+      <div class="card price-card start reveal"><div class="in"><span class="start-tag">Start here</span><h3>Free check</h3><p>I go through your business myself and send you a short report with the first three things I'd fix.</p></div><div class="p">Free</div></div>
+      <div class="card price-card reveal"><div class="in"><h3>Full journey audit</h3><p>A detailed report on every step, what your competitors are doing better, and a plan. We go through it together on a call.</p></div><div class="p">$197</div></div>
+      <div class="card price-card reveal"><div class="in"><h3>Fix one step</h3><p>I fix the step that needs it first, from start to finish. Replies, reminders, follow up or your website.</p></div><div class="p">From $399</div></div>
+      <div class="card price-card reveal"><div class="in"><h3>Advert management</h3><p>I set up and run your Facebook, Instagram or YouTube ads every month, and report on the customers who actually paid.</p></div><div class="p">From $500 / month</div></div>
+      <div class="card price-card reveal"><div class="in"><h3>Full setup</h3><p>Every step that needs work, connected together, with one place to see what's working.</p></div><div class="p">From $1,500</div></div>
+      <div class="card price-card reveal"><div class="in"><h3>Monthly care</h3><p>I keep everything running, check your results every month and keep improving things.</p></div><div class="p">From $199 / month</div></div>
+    </div>
+    <p class="naira">In Nigeria? <a data-wa="Hello Dominic, I'm in Nigeria. Can I get your prices in naira?" href="#" style="color:var(--bronze);font-weight:600">Send me a message on WhatsApp</a> and I'll give you a price in naira.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="center">
+      <div class="label">Honest answers</div>
+      <h2 class="reveal">Let me answer what you might be thinking</h2>
+      <p class="intro reveal">These are the questions my clients ask before we work together. Fair questions, so here are straight answers.</p>
+    </div>
+    <div class="faq-list reveal">
+      <details open><summary>He's in Nigeria. Can I trust him?</summary><div class="a"><p>Fair question. Yes, I'm in Nigeria, and I've worked with clients in the US, UK, Canada, Australia and Singapore since 2024. You get the scope and price in writing before anything starts, every account is opened in your name, and you're welcome to speak to my past clients. I work your hours.</p></div></details>
+      <details><summary>Is this another AI automation guy?</summary><div class="a"><p>No. Anybody can sign up for tools. The hard part is finding exactly where your business is getting it wrong, and that's what I do first. Sometimes the answer is software. Sometimes it's just a better message or a faster reply.</p></div></details>
+      <details><summary>I've paid others before and nothing changed.</summary><div class="a"><p>I understand, I hear this a lot. Usually the money went into bringing more customers to the door, while the real problem was what happened after they arrived. That's why I start by checking, not selling.</p></div></details>
+      <details><summary>This sounds expensive.</summary><div class="a"><p>Let me ask you this instead. What is one new customer worth to your business? If your leads ask every month and never buy, that money is already going to someone else. My job is to cost you less than what you're missing.</p></div></details>
+      <details><summary>Can you guarantee sales?</summary><div class="a"><p>No honest person can. What I promise is honest work, clear results before and after, and that you'll hear from me first if something isn't working. Then we change it.</p></div></details>
+      <details><summary>How do payments work?</summary><div class="a"><p>Everything is agreed in writing first. For projects, half to start and half when it's done. Monthly work is paid at the start of each month, and you can stop with 30 days' notice.</p></div></details>
+      <details><summary>Do you run Facebook, Instagram and YouTube ads?</summary><div class="a"><p>Yes. I set up and run Facebook and Instagram lead ads, click to WhatsApp ads and YouTube video ads. The ad budget is paid by you straight to Meta or Google, and I report on the leads and customers it brought, not just views and likes.</p></div></details>
+      <details><summary>Who owns the accounts and everything you build?</summary><div class="a"><p>You do. Every ad account, website, automation and sheet is opened in your name, and you get the logins from day one. If we ever stop working together, nothing leaves with me.</p></div></details>
+      <details><summary>How long does it take?</summary><div class="a"><p>Fixing one step usually takes one to two weeks. A full setup takes two to six weeks, depending on what's needed. Adverts can go live within a few days once I have access. You'll get the dates in writing before we start.</p></div></details>
+      <details><summary>Do I need to change my software?</summary><div class="a"><p>Usually not. I work with what you already use, and I only suggest something new if what you have truly can't do the job.</p></div></details>
+      <details><summary>Will you handle my patients' or customers' private information?</summary><div class="a"><p>Only what the job truly needs, and never in free tools that could misuse it. Medical questions always go to your staff, never to an automated reply. I build with UK GDPR, HIPAA and the Nigeria Data Protection Act in mind, and I always advise clinics to check final setups with their own lawyer.</p></div></details>
+      <details><summary>I'm an agency. Can you work under my brand?</summary><div class="a"><p>Yes. Your logo, your name, and I never contact your clients without your say so. I'll put that in writing.</p></div></details>
+      <details><summary>I'm in Nigeria. Do you charge in naira?</summary><div class="a"><p>Yes. Clients in Nigeria pay in naira by bank transfer. <a data-wa="Hello Dominic, I'm in Nigeria. Can I get your prices in naira?" href="#" style="color:var(--gold)">Send me a message</a> and I'll give you a price.</p></div></details>
+      <details><summary>What if I'm not happy?</summary><div class="a"><p>Tell me early, and we'll sort it out. The written scope protects both of us, so we always know what was agreed.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- AGENCIES -->
+<section class="agency" id="agencies">
+  <div class="wrap agency-grid">
+    <div class="reveal">
+      <div class="label">For marketing agencies</div>
+      <h2>The person behind your clients, under your brand</h2>
+      <p>You get the client, you run the marketing, and the enquiries start coming in. Then your client asks you, <em>"Why aren't these enquiries turning into sales?"</em> or <em>"Which of your adverts actually brought paying customers?"</em> That's usually where it gets uncomfortable.</p>
+      <p>That part is my work. I handle everything after the click, quietly. Your logo on the reports, your name on the emails. I never contact your clients directly, and I'll put that in writing. You keep the relationship, your client gets results, and you look good.</p>
+      <p>I can work inside the tools you already use, from Meta Business Suite and Google Ads to GoHighLevel, WhatsApp Business and your shared drives.</p>
+      <div class="btns"><a class="btn btn-gold" href="#check">Let me do a free check on one of your clients</a><a class="btn btn-wa" data-wa="Hello Dominic, I run an agency and I'd like to talk about white label work." href="#">Chat about white label work</a></div>
+    </div>
+    <div class="mock reveal">
+      <div class="lg">YOUR LOGO HERE</div>
+      <div class="row"><span>New enquiries this week</span><b>48</b></div>
+      <div class="row"><span>Replied within 5 minutes</span><b>46</b></div>
+      <div class="row"><span>Appointments fixed</span><b>19</b></div>
+      <div class="row"><span>Showed up</span><b>16</b></div>
+      <div class="row" style="border:0"><span>Paid</span><b>11</b></div>
+      <p style="font-size:12px;opacity:.6;margin:12px 0 0">Sample weekly report. Your branding, your client's results.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FREE CHECK -->
+<section id="check" style="background:radial-gradient(800px 500px at 10% 20%,rgba(247,177,21,.12),transparent 60%),var(--ink)">
+  <div class="wrap form-grid">
+    <div class="reveal">
+      <div class="label">Free check</div>
+      <h2>Would it be a bad idea to find out why more of your leads aren't paying you?</h2>
+      <p style="opacity:.85;font-size:17px">Tell me a little about your business and send me your website or page. I'll personally go through every step and send you a short, honest report: where the biggest problem is, and the first three things I'd fix. It's free, and there's no pressure to work with me.</p>
+      <p style="opacity:.85;font-size:17px">Prefer to talk face to face? <a href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener" style="color:var(--gold)">Pick a time for a short call</a>.</p>
+      <ul class="contact-list">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><a data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#">WhatsApp: +234 902 508 3343</a></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:dukeanddemandstudios@gmail.com">dukeanddemandstudios@gmail.com</a></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><a href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener">Pick a time for a video call</a></li>
+      </ul>
+    </div>
+    <form class="form-card reveal" id="checkForm">
+      <label for="f-name">Your name</label>
+      <input id="f-name" required placeholder="Your full name">
+      <label for="f-biz">Business name</label>
+      <input id="f-biz" required placeholder="What's your business called?">
+      <label for="f-site">Website or social page</label>
+      <input id="f-site" placeholder="Link to your website, Instagram or Facebook page">
+      <label for="f-type">What kind of business is it?</label>
+      <select id="f-type">
+        <option>Clinic, med spa or appointment business</option>
+        <option>Real estate developer or realtor</option>
+        <option>Marketing agency checking a client</option>
+        <option>Online store</option>
+        <option>Something else</option>
+      </select>
+      <label for="f-pain">What's giving you the biggest headache right now?</label>
+      <select id="f-pain">
+        <option>Customers don't find us</option>
+        <option>Our adverts aren't bringing the right leads</option>
+        <option>We take too long to reply</option>
+        <option>Customers don't show up</option>
+        <option>Customers don't come back</option>
+        <option>We don't know which advert works</option>
+        <option>I'm not sure</option>
+      </select>
+      <label for="f-msg">Anything else I should know?</label>
+      <textarea id="f-msg" placeholder="Tell me what's going on, the good and the bad"></textarea>
+      <button class="btn btn-gold" type="submit">Send it to me on WhatsApp</button>
+      <div class="form-note">Your details go straight to my WhatsApp. I read every one myself and reply within 48 hours.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final center">
+  <div class="wrap">
+    <h2>Let's talk about your business</h2>
+    <p class="intro" style="opacity:.9">Tell me what's going on, the good and the bad. If I can help, I'll show you exactly how. If I can't, I'll tell you honestly and point you to someone who can. Either way, you'll leave the chat knowing more than you did before.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn btn-dark" data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#">Chat with me on WhatsApp</a>
+      <a class="btn btn-dark" href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener" style="background:transparent;border-color:var(--charcoal);color:var(--charcoal)">Pick a time for a call</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#top"><img src="images/logo.png" alt="Duke and Demand Studios" width="672" height="412"></a>
+      <p>I help businesses turn the leads, patients and buyers already asking about them into paying customers.</p>
+    </div>
+    <div>
+      <h3>On this page</h3>
+      <ul><li><a href="#who">Who I help</a></li><li><a href="#what">What I do</a></li><li><a href="#services">Services</a></li><li><a href="#tools">Tools</a></li><li><a href="#work">My work</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#prices">Prices</a></li><li><a href="#faq">FAQ</a></li><li><a href="#check">Free check</a></li></ul>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <ul>
+        <li><a href="mailto:dukeanddemandstudios@gmail.com">dukeanddemandstudios@gmail.com</a></li>
+        <li><a data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#">WhatsApp: +234 902 508 3343</a></li>
+        <li><a href="https://calendly.com/dukeanddemand/ad-review" target="_blank" rel="noopener">Pick a time for a call</a></li>
+        <li>Mon to Fri, 9am to 11pm Lagos time. Weekends by appointment. I work your hours.</li>
+        <li>Based in Nigeria. Working with clients worldwide.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Follow me</h3>
+      <ul><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.upwork.com/freelancers/dominict6" target="_blank" rel="noopener">Upwork</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap bottom"><span>&copy; <span id="yr">2026</span> Duke &amp; Demand Studios. All rights reserved.</span><span>Privacy Policy &middot; Terms of Service</span></div>
+</footer>
+
+
+<!-- welcome chat (added) -->
+<div class="chat" id="chat" role="dialog" aria-label="Chat with Dominic" aria-hidden="true">
+  <div class="chat-head">
+    <div class="chat-av"><img src="images/dominic.webp" alt="Dominic"><i></i></div>
+    <div><b>Dominic</b><span>Founder, Duke &amp; Demand Studios</span></div>
+    <button class="chat-x" id="chatClose" aria-label="Close chat">&#10005;</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-foot">
+    <input id="chatInput" placeholder="Type what's on your mind" aria-label="Your message">
+    <button class="chat-send" id="chatSend" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+  </div>
+  <div class="chat-note" id="chatNote">Your message opens in WhatsApp and comes straight to me.</div>
+</div>
+<button class="chat-open" id="chatOpen" aria-label="Talk to Dominic"><img src="images/dominic.webp" alt=""><span>Talk to Dominic</span></button>
+
+<!-- image viewer (added) -->
+<div class="lightbox" id="lightbox" aria-hidden="true"><button id="lbClose" aria-label="Close">&#10005;</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+
+<button id="toTop" aria-label="Back to top"><span>&#8593;</span></button>
+<a class="wa" data-wa="Hello Dominic, I saw your website and I'd like to talk about my business." href="#" aria-label="Chat with Dominic on WhatsApp">
+  <span class="bubble">Chat with Dominic</span>
+  <span class="circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>
+</a>
+
+<script>
+(function(){
+  var WA = 'https://wa.me/2349025083343?text=';
+  // WhatsApp links with a ready message
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = WA + encodeURIComponent(a.getAttribute('data-wa'));
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+  document.querySelectorAll('[data-tool]').forEach(function(a){
+    a.href = WA + encodeURIComponent('Hello Dominic, I saw ' + a.getAttribute('data-tool') + ' on your website. Can you help my business with it?');
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // mobile menu
+  var menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open); burger.innerHTML = open ? '&#10005;' : '&#9776;';
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+    menu.classList.remove('open'); burger.innerHTML = '&#9776;'; document.body.style.overflow = '';
+  });});
+
+  // scroll progress, rotating brand glow, back to top
+  var bar = document.getElementById('progress'), glow = document.getElementById('spinGlow'), top = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight, y = h.scrollTop || document.body.scrollTop;
+    var p = max > 0 ? y / max : 0;
+    bar.style.width = (p * 100) + '%';
+    bar.style.backgroundPosition = (p * 300) + '% 0';
+    glow.style.transform = 'rotate(' + (y * 0.12) + 'deg)';
+    top.style.setProperty('--p', Math.round(p * 360));
+    top.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  top.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // reveal on scroll
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+
+  // counters
+  var cio = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(e){
+    if(!e.isIntersecting) return; var el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '', t0 = null;
+    function step(t){ if(!t0) t0 = t; var k = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))) + suf; if(k < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step); cio.unobserve(el);
+  }); }, {threshold:.6}) : null;
+  if (cio) document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // tabs
+  document.querySelectorAll('.tab').forEach(function(b){ b.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){ x.classList.remove('on'); });
+    document.querySelectorAll('.panel').forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on'); var p = document.getElementById(b.dataset.tab); p.classList.add('on');
+    p.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  });});
+
+  // carousels
+  document.querySelectorAll('.c-nav button').forEach(function(b){ b.addEventListener('click', function(){
+    var r = document.getElementById(b.dataset.rail), card = r.firstElementChild;
+    var w = card ? card.getBoundingClientRect().width + 22 : 400;
+    r.scrollBy({left: w * (+b.dataset.dir), behavior:'smooth'});
+  });});
+  // reviews move by themselves, pause when touched
+  var rev = document.getElementById('revRail'), hold = false;
+  rev.addEventListener('mouseenter', function(){ hold = true; }); rev.addEventListener('mouseleave', function(){ hold = false; });
+  rev.addEventListener('touchstart', function(){ hold = true; }, {passive:true});
+  setInterval(function(){
+    if (hold) return; var card = rev.firstElementChild; if(!card) return;
+    var w = card.getBoundingClientRect().width + 22;
+    if (rev.scrollLeft + rev.clientWidth >= rev.scrollWidth - 10) rev.scrollTo({left:0, behavior:'smooth'});
+    else rev.scrollBy({left:w, behavior:'smooth'});
+  }, 6000);
+
+  // free check form goes to WhatsApp
+  document.getElementById('checkForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    var text = 'Hello Dominic, I would like a free check.\n\n'
+      + 'Name: ' + v('f-name') + '\n'
+      + 'Business: ' + v('f-biz') + '\n'
+      + 'Website or page: ' + (v('f-site') || 'None yet') + '\n'
+      + 'Type of business: ' + v('f-type') + '\n'
+      + 'Biggest headache: ' + v('f-pain') + '\n'
+      + (v('f-msg') ? 'More details: ' + v('f-msg') : '');
+    window.open(WA + encodeURIComponent(text), '_blank');
+  });
+})();
+</script>
+
+<script>
+/* dynamic layer (added) */
+(function(){
+  var WA = 'https://wa.me/2349025083343?text=';
+  var fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function store(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch(e){ return null; } }
+
+  /* header shadow and active menu link */
+  var header = document.querySelector('header');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.menu > a[href^="#"]'));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function spy(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    header.classList.toggle('scrolled', y > 20);
+    var mark = y + window.innerHeight * 0.35, cur = -1;
+    targets.forEach(function(t, i){ if (t && t.offsetTop <= mark) cur = i; });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === cur); });
+  }
+  window.addEventListener('scroll', spy, {passive:true}); spy();
+
+  /* label lines draw in */
+  if ('IntersectionObserver' in window) {
+    var lo = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('lin'); lo.unobserve(e.target); } }); }, {threshold:.6});
+    document.querySelectorAll('.label').forEach(function(l){ lo.observe(l); });
+  }
+
+  /* staggered reveal inside grids */
+  document.querySelectorAll('.grid, .steps, .proc, .proof-grid').forEach(function(g){
+    var i = 0; Array.prototype.forEach.call(g.children, function(c){ if (c.classList.contains('reveal')) { c.style.setProperty('--d', (i++ % 6) * 0.08 + 's'); } });
+  });
+
+  /* spotlight on cards */
+  if (fine) {
+    document.addEventListener('pointermove', function(e){
+      var el = e.target.closest && e.target.closest('.card, .stat, .review');
+      if (!el) return; var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }, {passive:true});
+  }
+
+  /* magnetic buttons */
+  if (fine && !calm) {
+    document.querySelectorAll('.btn').forEach(function(b){
+      b.addEventListener('pointermove', function(e){
+        var r = b.getBoundingClientRect(), x = (e.clientX - r.left - r.width/2) * 0.12, y = (e.clientY - r.top - r.height/2) * 0.25;
+        b.style.translate = x.toFixed(1) + 'px ' + y.toFixed(1) + 'px';
+      });
+      b.addEventListener('pointerleave', function(){ b.style.translate = ''; });
+    });
+  }
+
+  /* click ripple */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.btn'); if (!b || calm) return;
+    var r = b.getBoundingClientRect(), s = Math.max(r.width, r.height), sp = document.createElement('span');
+    sp.className = 'ripple'; sp.style.width = sp.style.height = s + 'px';
+    sp.style.left = (e.clientX - r.left - s/2) + 'px'; sp.style.top = (e.clientY - r.top - s/2) + 'px';
+    b.appendChild(sp); setTimeout(function(){ sp.remove(); }, 700);
+  });
+
+  /* gentle tilt on screenshots */
+  if (fine && !calm) {
+    document.querySelectorAll('.shot').forEach(function(s){
+      s.addEventListener('pointermove', function(e){
+        var r = s.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+        s.classList.add('tilting'); s.style.transform = 'perspective(900px) rotateY(' + (px * 6).toFixed(2) + 'deg) rotateX(' + (-py * 6).toFixed(2) + 'deg)';
+      });
+      s.addEventListener('pointerleave', function(){ s.classList.remove('tilting'); s.style.transform = ''; });
+    });
+  }
+
+  /* image viewer for screenshots */
+  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+  document.querySelectorAll('.shot img, .work .card > img').forEach(function(img){
+    img.classList.add('zoomable'); img.setAttribute('tabindex', '0');
+    function open(){
+      var cap = img.closest('.shot') ? img.closest('.shot').querySelector('.cap b') : img.closest('.card').querySelector('h3');
+      lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt; lbCap.textContent = cap ? cap.textContent : img.alt;
+      lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+    }
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', function(e){ if (e.key === 'Enter') open(); });
+  });
+  function closeLb(){ lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; }
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+
+  /* welcome chat */
+  var chat = document.getElementById('chat'), body = document.getElementById('chatBody'), opener = document.getElementById('chatOpen');
+  var input = document.getElementById('chatInput'), started = false;
+  function lagosTime(){
+    try { return new Date().toLocaleTimeString('en-GB', {hour:'numeric', minute:'2-digit', hour12:true, timeZone:'Africa/Lagos'}); } catch(e){ return ''; }
+  }
+  function hello(){
+    var local = new Date().getHours();
+    return local < 12 ? 'Good morning' : local < 17 ? 'Good afternoon' : 'Good evening';
+  }
+  function bubble(html, wait){
+    return new Promise(function(done){
+      var t = document.createElement('div'); t.className = 'typing'; t.innerHTML = '<i></i><i></i><i></i>';
+      body.appendChild(t); body.scrollTop = body.scrollHeight;
+      setTimeout(function(){ t.remove(); var b = document.createElement('div'); b.className = 'bub'; b.innerHTML = html; body.appendChild(b); body.scrollTop = body.scrollHeight; done(); }, calm ? 0 : wait);
+    });
+  }
+  var options = [
+    ['My leads ask but don\'t pay', 'Hello Dominic, my leads ask questions but they don\'t end up paying. Can you look at my business?'],
+    ['I need adverts that bring customers', 'Hello Dominic, I need Facebook, Instagram or YouTube ads that bring real customers.'],
+    ['I need a website or funnel', 'Hello Dominic, I need a website or a sales funnel for my business.'],
+    ['Replies and follow up are a headache', 'Hello Dominic, replying and following up with my customers is a headache. Can you set up a system for it?'],
+    ['I run an agency', 'Hello Dominic, I run an agency and I\'d like to talk about white label work.'],
+    ['Something else', 'Hello Dominic, I saw your website and I\'d like to talk about my business.']
+  ];
+  function go(msg){ window.open(WA + encodeURIComponent(msg), '_blank', 'noopener'); }
+  function start(){
+    if (started) return; started = true;
+    bubble(hello() + '! Welcome. You\'re speaking with Dominic, the owner of Duke &amp; Demand Studios.', 700)
+    .then(function(){ return bubble('Is anything bothering you about your business today? Tap whatever sounds like you, or type it below. It comes straight to my WhatsApp.', 1100); })
+    .then(function(){
+      var q = document.createElement('div'); q.className = 'quick';
+      options.forEach(function(o){ var b = document.createElement('button'); b.type = 'button'; b.textContent = o[0]; b.addEventListener('click', function(){ go(o[1]); }); q.appendChild(b); });
+      body.appendChild(q); body.scrollTop = body.scrollHeight;
+      var t = lagosTime(); if (t) document.getElementById('chatNote').textContent = 'It\'s ' + t + ' in Lagos. Your message opens in WhatsApp and comes straight to me.';
+    });
+  }
+  function openChat(){ chat.classList.add('open'); chat.setAttribute('aria-hidden', 'false'); opener.classList.remove('show'); start(); }
+  function closeChat(){ chat.classList.remove('open'); chat.setAttribute('aria-hidden', 'true'); opener.classList.add('show'); store('dd_chat', 'closed'); }
+  document.getElementById('chatClose').addEventListener('click', closeChat);
+  opener.addEventListener('click', openChat);
+  function send(){ var v = input.value.trim(); if (!v) { input.focus(); return; } go('Hello Dominic, ' + v); input.value = ''; }
+  document.getElementById('chatSend').addEventListener('click', send);
+  input.addEventListener('keydown', function(e){ if (e.key === 'Enter') send(); });
+
+  if (store('dd_chat') === 'closed') { opener.classList.add('show'); }
+  else {
+    var fired = false;
+    function auto(){ if (fired) return; fired = true; openChat(); }
+    setTimeout(auto, 14000);
+    window.addEventListener('scroll', function once(){
+      var h = document.documentElement; if ((h.scrollTop) / (h.scrollHeight - h.clientHeight) > 0.28) { auto(); window.removeEventListener('scroll', once); }
+    }, {passive:true});
+  }
+
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { if (lb.classList.contains('open')) closeLb(); else if (chat.classList.contains('open')) closeChat(); } });
+})();
+</script>
+</body>
+</html>
